@@ -1,4 +1,4 @@
-with open('1.txt') as file:
+with open('5.txt') as file:
     text = file.read()
 
 def sort(text):
